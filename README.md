@@ -95,3 +95,11 @@ External constraints:
 Pull requests and pushes to `main` run CI. A `v*` tag releases the image `ghcr.io/nalbam/sample-web:<tag>`
 and a GitHub Release with the site archive. Jenkins can run the same pipeline with Nexus and Harbor or ECR.
 See [docs/pipeline.md](docs/pipeline.md).
+
+## Runway
+
+In a private repository, copy [`application.example.yaml`](application.example.yaml)
+to `application.yaml` at the repository root. Set `spec.repository` to your
+repository, `spec.name` to the Runway project slug and `spec.owner` to its
+owner's subject ID. Run `application_validate` on the completed file before
+committing it. Configure pipelines and resources in the Runway project.

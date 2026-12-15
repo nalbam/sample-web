@@ -1,9 +1,9 @@
-apiVersion: agent.opspresso.com/v4
+apiVersion: agentops.clush.net/v4
 kind: Application
 spec:
-  name: "sample-web-7"
+  name: sample-web
   repository: "github.com/nalbam/sample-web"
-  owner: "dBT43yQ7DQIIIMlYbjiXsIr8tbuIgVJA"
+  owner: PROJECT_OWNER_SUBJECT
   description: "Nginx static sample web"
 runtime:
   port: 8080
